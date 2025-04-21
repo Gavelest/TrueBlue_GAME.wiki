@@ -12,4 +12,5 @@ Here are some of the dot points that we took from those games:
 ![image](https://github.com/user-attachments/assets/310eb598-12f1-4918-944a-e5544a8ab58d)
 Mock-up Combat Screen, we are also experimenting with a third person camera that circles the player and enemies in a circle
 
-
+To show our player loses Sanity,  we want to implement on-screen effects that will scare the player and reel them into a life-or-death mentality. Do they push thru and risk it all? Do they stay put and heal while also risking an enemy catching up to kill them?
+Similar to Jinx's hallucinations in Arcane, we want to have the same scratchy and distorted faces pop up. These will be hand animated.
