@@ -8,3 +8,8 @@ Here are some of the dot points that we took from those games:
 - Interesting Landscapes
 - Scary Enemies
 - Resource Management
+
+![image](https://github.com/user-attachments/assets/310eb598-12f1-4918-944a-e5544a8ab58d)
+Mock-up Combat Screen, we are also experimenting with a third person camera that circles the player and enemies in a circle
+
+
