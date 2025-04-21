@@ -1,2 +1,4 @@
-## Home
-* [Intro] (https://github.com/Gavelest/TrueBlue_GAME/wiki)
+**Wiki**
+* [Intro](https://github.com/Gavelest/TrueBlue_GAME/wiki)
+
+**Art Design**
