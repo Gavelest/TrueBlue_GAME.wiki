@@ -3,7 +3,7 @@
 
 Aesthetics
 * [Overall](https://github.com/Gavelest/TrueBlue_GAME/wiki/Aesthetics-Overall)
-* [Inspirations]
+* [Inspirations] WIP
 * [Mood Boards](https://github.com/Gavelest/TrueBlue_GAME/wiki/Mood-Boards)
 
 **Art Style Guidelines**
