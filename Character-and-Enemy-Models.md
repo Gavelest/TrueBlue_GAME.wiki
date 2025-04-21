@@ -15,4 +15,4 @@ Here are some guidelines on keeping our 3D models for our characters and enemies
 - We will add eye details in the form of animations
 
 **Texturing**
-- As followed [here]
+- As followed [here](https://github.com/Gavelest/TrueBlue_GAME/wiki/Textures)
