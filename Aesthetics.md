@@ -4,9 +4,14 @@
 Main Protagonist, No Link.
 
 * Animals
+![image](https://github.com/user-attachments/assets/021e51c4-ed26-46c0-929a-64611f82023b)
+[Dingo Walker](https://au.pinterest.com/LeilaniMumford/low_poly_dogs/)
 
 * Landscapes
 
-* Inspirations
+
+***
+
+**Inspirations**
 
 *
