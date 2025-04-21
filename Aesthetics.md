@@ -1,26 +1,25 @@
-**Mood boards and links to them**
-* Player/Humans:
+## Mood boards and links to them
+### Player/Humans:
 ![TrueBlue](https://github.com/user-attachments/assets/b6c9995a-23a5-487e-8b6d-5f8c8345c500)
 Main Protagonist, No Link.
 
-* Animals
+### Animals
 ![image](https://github.com/user-attachments/assets/021e51c4-ed26-46c0-929a-64611f82023b)
-[Dingo Walker](https://au.pinterest.com/LeilaniMumford/low_poly_dogs/)
-
-No Image.
-[Low Poly Animal References](https://au.pinterest.com/LeilaniMumford/low_poly_animals/)
+* [Low Poly Dog References](https://au.pinterest.com/LeilaniMumford/low_poly_dogs/)
 
 ![image](https://github.com/user-attachments/assets/4b123be1-06df-423c-873e-478b284b5f09)
-[Wombat Tank](https://au.pinterest.com/LeilaniMumford/wombat/)
+* [Wombat Tank](https://au.pinterest.com/LeilaniMumford/wombat/)
 
 ![image](https://github.com/user-attachments/assets/3b3108a2-9b18-476f-a24a-95a137cf9238)
-[Quok-king](https://au.pinterest.com/LeilaniMumford/quokka/)
+* [Quok-king](https://au.pinterest.com/LeilaniMumford/quokka/)
 
-* Landscapes
+* No Image.
+* [Low Poly Animal References](https://au.pinterest.com/LeilaniMumford/low_poly_animals/)
+## Landscapes
 
 
 ***
 
-**Inspirations**
+## Inspirations
 
 *
