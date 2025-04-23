@@ -13,5 +13,5 @@
 **Gameplay**
 * [Special Mechanics]
 * [Turn Based Combat]
-* [Resource/Inventory] Management
+* [Resource/Inventory Management]
 * 
