@@ -1,5 +1,5 @@
 **Wiki**
-* [Intro](https://github.com/Gavelest/TrueBlue_GAME/wiki)
+* [Introduction](https://github.com/Gavelest/TrueBlue_GAME/wiki)
 
 **Aesthetics**
 * [Overall](https://github.com/Gavelest/TrueBlue_GAME/wiki/Aesthetics-Overall)
@@ -9,6 +9,17 @@
 **Art Style Guidelines**
 * [Character and Enemy Models](https://github.com/Gavelest/TrueBlue_GAME/wiki/Character-and-Enemy-Models)
 * [Textures](https://github.com/Gavelest/TrueBlue_GAME/wiki/Textures)
+
+**2D Assets & Concepts**
+* [UI Design]
+* [Main Character (2D)]
+* [Creatures & Enemies]
+* [Weapons]
+
+**3D Assets**
+* [Main Character (3D)]
+* [Environments/Props]
+* [Creatures & Enemies]
 
 **Gameplay**
 * [Special Mechanics]
