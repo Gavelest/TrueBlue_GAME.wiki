@@ -11,7 +11,7 @@
 * [Textures](https://github.com/Gavelest/TrueBlue_GAME/wiki/Textures)
 
 **2D Assets & Concepts**
-* [UI Design]
+* [User Interface (UI)](https://github.com/Gavelest/TrueBlue_GAME/wiki/User-Interface)
 * [Main Character (2D)]
 * [Creatures & Enemies]
 * [Weapons]
