@@ -23,6 +23,7 @@ Lose = Player health depleting past 0, even if they have hirelings.
 
 If the player wins;
 The player will be able to continue their run.
+
 If the player loses;
 The player will be able to reload their last save.
 
