@@ -1,4 +1,4 @@
-Turn Based Combat (TBC) will be initiated with an enemy coming in contact with the player's character model, there will be a smooth transition from the 'overworld' to the combat 'arena'.
+Turn Based Combat will be initiated with an enemy coming in contact with the player's character model, there will be a smooth transition from the 'overworld' to the combat 'arena'.
 
 The player will have a variety of weapons to choose from; guns, knives, bottles, etc. that can be packaged into ranged or melee weapons.
 Different weapons will have different stats such as accuracy, damage and effect (if applicable).
