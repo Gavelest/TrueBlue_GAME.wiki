@@ -23,6 +23,6 @@
 
 **Gameplay**
 * [Special Mechanics]
-* [Turn Based Combat]
+* [Turn Based Combat](https://github.com/Gavelest/TrueBlue_GAME/wiki/Turn-Based-Combat)
 * [Resource/Inventory Management]
 * 
