@@ -13,6 +13,7 @@ The player will also come across dangerous enemies that all have unique stats an
 - The Kookaburrah: 
 - The Kangaroo
 
+
 Each turn each character (player and any hirelings if available) will take their turn with only 1 action.
 Each turn every enemy will take turns attacking the player and any hirelings if available.
 
@@ -24,6 +25,7 @@ If the player wins;
 The player will be able to continue their run.
 If the player loses;
 The player will be able to reload their last save.
+
 
 Notes:
 - Could try a revive (a second chance) like in Earthbound, Undertale and BG3.
