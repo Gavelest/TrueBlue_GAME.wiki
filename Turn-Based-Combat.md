@@ -28,6 +28,9 @@ If the player loses;
 - The player will be able to reload their last save.
 
 
+***
+
+
 Notes:
 - Could try a revive (a second chance) like in Earthbound, Undertale and BG3.
 - Limited saves? Saving is enabled only if they are in a safe area?
