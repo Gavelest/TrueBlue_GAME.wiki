@@ -20,5 +20,11 @@ Win/Lose state is found if;
 Win = Player killing every enemy in the combat scene without depleting their health to 0.
 Lose = Player health depleting past 0, even if they have hirelings.
 
+If the player wins;
+The player will be able to continue their run.
+If the player loses;
+The player will be able to reload their last save.
+
 Notes:
 - Could try a revive (a second chance) like in Earthbound, Undertale and BG3.
+- Limited saves? Saving is enabled only if they are in a safe area?
