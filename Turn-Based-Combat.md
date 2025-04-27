@@ -18,14 +18,14 @@ Each turn each character (player and any hirelings if available) will take their
 Each turn every enemy will take turns attacking the player and any hirelings if available.
 
 Win/Lose state is found if;
-Win = Player killing every enemy in the combat scene without depleting their health to 0.
-Lose = Player health depleting past 0, even if they have hirelings.
+- Win = Player killing every enemy in the combat scene without depleting their health to 0.
+- Lose = Player health depleting past 0, even if they have hirelings.
 
 If the player wins;
-The player will be able to continue their run.
+- The player will be able to continue their run.
 
 If the player loses;
-The player will be able to reload their last save.
+- The player will be able to reload their last save.
 
 
 Notes:
