@@ -10,11 +10,15 @@ Things can be opted out to be handwritten by us.
 Perhaps something reminiscent of a typewriter?
 
 ### Potential typefaces
+(All of these are free for commercial use.)
 ![image](https://github.com/user-attachments/assets/8dfce1f6-2dcb-481c-b07a-ab62dc11f72d)
 ![image](https://github.com/user-attachments/assets/9aff732e-5ddb-4ede-a5dd-5b98d3c76dd1)
 ![image](https://github.com/user-attachments/assets/63779bb9-381f-4a6e-90d9-61e6734dffc2)
 ![image](https://github.com/user-attachments/assets/444c297f-77e8-4c78-8b4b-06a8985da049)
 ![image](https://github.com/user-attachments/assets/3f841e02-5247-4d15-bdb5-72270c52cc2c)
+![image](https://github.com/user-attachments/assets/861b4fe9-0731-43b9-8fd7-cfdc29fb6a7d)
+![image](https://github.com/user-attachments/assets/736c4301-3a77-4865-aa4e-2621f2e53cb1)
+
 
 
 ## Main Menu
