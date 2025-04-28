@@ -19,3 +19,6 @@ Main Protagonist, No Link.
 * No Image.
 * [Low Poly Animal References](https://au.pinterest.com/LeilaniMumford/low_poly_animals/)
 ## Landscapes
+
+## Weapons
+![Untitled(1)](https://github.com/user-attachments/assets/707a4906-ec2e-460f-94ed-11638abeb2ef)
