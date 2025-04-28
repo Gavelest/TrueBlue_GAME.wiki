@@ -40,24 +40,40 @@ Contents -
 * True Blue Title/Logo? (Not entirely necessary for a pause menu)
 * PAUSED
 * Resume
-* Save
+* Save/Load
 * Options
 * Main Menu
 * Quit
 
 ![UI_Concepting_PauseMenu](https://github.com/user-attachments/assets/6b53dcc9-e5ad-490a-9b31-c2afbb09102c)
 
+## Save/Load Menu
+Simple slot system, just chuck it on a simple background that covers the screen.
+
+Contents -
+* Continue/Back
+* Main Menu (?)
+* Save
+* Load
+-
+* Save Slot 1
+* Save Slot 2
+* Save Slot 3
+* ???
+
 ## Game Over
 TBD
 
 Contents -
-Simple to the point, perhaps a small illustration reminiscent of game over screens like Earthbound, but for the most part might stick to being pretty much one background colour.
+Simple to the point, perhaps a small illustration reminiscent of game over screens like Earthbound, but for the most part, might stick to being pretty much one background colour.
 * Game Over Text of some kind
 * Continue
 * Quit
 
 ## Inventory
 TBD
+
+Depending on its implementation, the inventory system will need a lot of work in the UI department.
 
 ## Pop-up text
 For things that aren't combat-related, stuff like characters talking, sounds, etc. Essentially subtitles.
