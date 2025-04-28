@@ -1,10 +1,19 @@
 # The User Interface
 Since we're taking inspiration from dark fantasy games, horror RPGs and the like the main UI the player interacts with, other than the inventory perhaps, is fairly simple.
 
+## Main Menu
+TBD
+
 ## Pause Menu
 Made to look like a piece of worn old paper that's be folded, refolded, used and reused over and over.
 
 ![UI_Concepting_PauseMenu](https://github.com/user-attachments/assets/6b53dcc9-e5ad-490a-9b31-c2afbb09102c)
+
+## Game Over
+TBD
+
+## Inventory
+TBD
 
 ## Pop up text
 For things that aren't combat related, stuff like characters talking, sounds etc. Essentially subtitles.
