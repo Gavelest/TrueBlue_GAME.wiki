@@ -1,5 +1,21 @@
 # The User Interface
-Since we're taking inspiration from dark fantasy games, horror RPGs and the like the main UI the player interacts with, other than the inventory perhaps, is fairly simple.
+Since we're taking inspiration from dark fantasy games, old west, horror RPGs and the like the main UI the player interacts with, other than the inventory perhaps, is fairly simple and minimal yet still keeping the aesthetic in mind. 
+
+Where possible, without it being too much, things should be a little scratchy and/or worn feeling, using potentially old paper textures or things similar.
+
+## Typeface?
+Potential typography to be used in the game, at least in terms of simple bodies of text like the pop-up text.
+Things can be opted out to be handwritten by us. 
+
+Perhaps something reminiscent of a typewriter?
+
+### Potential typefaces
+![image](https://github.com/user-attachments/assets/8dfce1f6-2dcb-481c-b07a-ab62dc11f72d)
+![image](https://github.com/user-attachments/assets/9aff732e-5ddb-4ede-a5dd-5b98d3c76dd1)
+![image](https://github.com/user-attachments/assets/63779bb9-381f-4a6e-90d9-61e6734dffc2)
+![image](https://github.com/user-attachments/assets/444c297f-77e8-4c78-8b4b-06a8985da049)
+![image](https://github.com/user-attachments/assets/3f841e02-5247-4d15-bdb5-72270c52cc2c)
+
 
 ## Main Menu
 TBD
