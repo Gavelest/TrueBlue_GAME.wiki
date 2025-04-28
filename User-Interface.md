@@ -22,7 +22,7 @@ Various Bars and indicators were drafted but we're leaning towards making insani
 
 **Potentially scrapped Insanity indicators**
 Was eventually going to look into basing the indicator off of Australian fire risk signs.
-![image](https://github.com/user-attachments/assets/bd834c70-4c4b-432c-afa9-7d6429d03eb9)
+![image](https://github.com/user-attachments/assets/74ddb7a5-ee94-4abf-a744-3614e2630f86)
 ![image](https://github.com/user-attachments/assets/96c08468-c258-49f1-9488-2fb6662b28d1)
 
 
