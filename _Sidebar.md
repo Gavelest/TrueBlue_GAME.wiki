@@ -14,7 +14,7 @@
 * [User Interface (UI)](https://github.com/Gavelest/TrueBlue_GAME/wiki/User-Interface)
 * [Main Character (2D)]
 * [Creatures & Enemies]
-* [Weapons]
+* [Weapons](https://github.com/Gavelest/TrueBlue_GAME/wiki/Weapons)
 
 **3D Assets**
 * [Main Character (3D)]
