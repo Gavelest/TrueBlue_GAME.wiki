@@ -6,7 +6,7 @@ Made to look like a piece of worn old paper that's be folded, refolded, used and
 
 ![UI_Concepting_PauseMenu](https://github.com/user-attachments/assets/6b53dcc9-e5ad-490a-9b31-c2afbb09102c)
 
-## Pop up text UI
+## Pop up text
 For things that aren't combat related, stuff like characters talking, sounds etc. Essentially subtitles.
 
 Leaning towards just simple text hovering over the characters head which can potentially be used in-combat as idle/reaction text during the fights. Might be affected by the insanity of the player character.
@@ -16,6 +16,10 @@ Leaning towards just simple text hovering over the characters head which can pot
 
 ## Combat WIP
 (I'll probably flesh this out more once I have a better idea of how it'll work on the tech side though it should be reminiscent of standard turn-based RPGs)
+
+**Rough Combat concepts**
+![image](https://github.com/user-attachments/assets/fe3230b0-5aa4-4a04-9b00-74c0485e29bf)
+
 
 ## Insanity Indicator WIP
 Various Bars and indicators were drafted but we're leaning towards making insanity purely a visual effect as an indicator rather than your standard health-bar like indicator.
