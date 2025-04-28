@@ -24,13 +24,37 @@ Something reminiscent of a typewriter?
 ## Main Menu
 TBD
 
+Contents -
+Interactable interface either in the centre or on the left side.
+Background illustration, potential parts animated?
+* True Blue Title/Logo 
+* New Game
+* Load/Continue
+* Options
+* Quit
+
 ## Pause Menu
 Made to look like a piece of worn old paper that's be folded, refolded, used and reused over and over.
+
+Contents -
+* True Blue Title/Logo? (Not entirely necessary for a pause menu)
+* PAUSED
+* Resume
+* Save
+* Options
+* Main Menu
+* Quit
 
 ![UI_Concepting_PauseMenu](https://github.com/user-attachments/assets/6b53dcc9-e5ad-490a-9b31-c2afbb09102c)
 
 ## Game Over
 TBD
+
+Contents -
+Simple to the point, perhaps a small illustration reminiscent of game over screens like Earthbound, but for the most part might stick to being pretty much one background colour.
+* Game Over Text of some kind
+* Continue
+* Quit
 
 ## Inventory
 TBD
