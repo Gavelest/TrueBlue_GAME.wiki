@@ -18,7 +18,7 @@
 
 **3D Assets**
 * [Main Character (3D)]
-* [Environments/Props]
+* [Environments/Props](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environment-Props)
 * [Creatures & Enemies]
 
 **Tech/Coding?**
