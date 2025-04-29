@@ -31,7 +31,7 @@ Stage 4 (91-100%)
 - player accuracy down
 - large increase in dmg from enemies
 
-# Please note that we are working on specific percentages for dmg recieved.
+### Please note that we are working on specific percentages for dmg recieved.
 
 How to reduce Insanity;
 - Using specific items that help reduce insanity (alcohol lol)
