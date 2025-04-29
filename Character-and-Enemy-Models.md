@@ -1,7 +1,21 @@
 # Intro
-Here are some guidelines on keeping our 3D models for our characters and enemies consistent
+
+**Art Direction**
+There were 2 key ideas we needed to follow when making the models for True Blue.
+1. The models need to be Australian
+1. The models need to be low poly
+
+As True Blue is set in Australia it only made sense for the enemies and world to be Australian, though we opted to add a little horror twist.
+The main inspiration for the models came from reality, objects or landscapes commonly seen in the Australian outback. Some of the horror elements came
+from scenery found in outback Australia, the desolation and isolation present in the vast open fields of nothings that Australia is known for.
+
 
 ***
+
+
+
+Here are some guidelines on keeping our 3D models for our characters and enemies consistent
+
 
 **Low Poly Models**
 - Characters and Enemies are under 2500k tris
