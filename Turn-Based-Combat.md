@@ -33,4 +33,4 @@ If the player loses;
 
 Notes:
 - Could try a revive (a second chance) like in Earthbound, Undertale and BG3.
-- Limited saves? Saving is enabled only if they are in a safe area?
+- Limited/Restricted saves? Saving is enabled only if they are in a safe area?
