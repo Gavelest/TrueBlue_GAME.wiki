@@ -12,7 +12,7 @@
 
 **2D Assets & Concepts**
 * [User Interface (UI)](https://github.com/Gavelest/TrueBlue_GAME/wiki/User-Interface)
-* [Main Character (2D)]
+* [Main Character (2D)](https://github.com/Gavelest/TrueBlue_GAME/wiki/Main-Character-(2D))
 * [Creatures & Enemies]
 * [Weapons](https://github.com/Gavelest/TrueBlue_GAME/wiki/Weapons)
 
