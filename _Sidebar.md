@@ -1,8 +1,6 @@
 **Wiki**
 * [Introduction](https://github.com/Gavelest/TrueBlue_GAME/wiki)
 
-### - Art -
-
 **Aesthetics**
 * [Overall](https://github.com/Gavelest/TrueBlue_GAME/wiki/Aesthetics-Overall)
 * [Inspirations](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inspirations)
@@ -22,8 +20,6 @@
 * [Main Character (3D)]
 * [Environments/Props](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environment-Props)
 * [Creatures & Enemies]
-
-### - Tech -
 
 **Tech/Coding?**
 * Coding standards?
