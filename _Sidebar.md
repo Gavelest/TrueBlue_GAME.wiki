@@ -1,5 +1,6 @@
 **Wiki**
 * [Introduction](https://github.com/Gavelest/TrueBlue_GAME/wiki)
+* [Design Guide](https://github.com/Gavelest/TrueBlue_GAME/wiki/Design-Guide)
 
 **Aesthetics**
 * [Overall](https://github.com/Gavelest/TrueBlue_GAME/wiki/Aesthetics-Overall)
