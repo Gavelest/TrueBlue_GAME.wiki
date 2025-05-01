@@ -11,7 +11,7 @@
 * [Textures](https://github.com/Gavelest/TrueBlue_GAME/wiki/Textures)
 
 **File Naming**
-* [Rules]
+* [Rules](https://github.com/Gavelest/TrueBlue_GAME/wiki/File-Naming-Rules)
 
 **2D Assets & Concepts**
 * [User Interface (UI)](https://github.com/Gavelest/TrueBlue_GAME/wiki/User-Interface)
