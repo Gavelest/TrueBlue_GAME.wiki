@@ -2,11 +2,9 @@
 * [Introduction](https://github.com/Gavelest/TrueBlue_GAME/wiki)
 * [Design Guide](https://github.com/Gavelest/TrueBlue_GAME/wiki/Design-Guide)
 
-**Aesthetics**
+**Art Style Guidelines**
 * [Overall](https://github.com/Gavelest/TrueBlue_GAME/wiki/Aesthetics-Overall)
 * [Inspirations and Mood Boards](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inspirations-and-Moodboards)
-
-**Art Style Guidelines**
 * [Character and Enemy Models](https://github.com/Gavelest/TrueBlue_GAME/wiki/Character-and-Enemy-Models)
 * [Textures](https://github.com/Gavelest/TrueBlue_GAME/wiki/Textures)
 
