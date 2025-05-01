@@ -10,6 +10,9 @@
 * [Character and Enemy Models](https://github.com/Gavelest/TrueBlue_GAME/wiki/Character-and-Enemy-Models)
 * [Textures](https://github.com/Gavelest/TrueBlue_GAME/wiki/Textures)
 
+**File Naming**
+* [Rules]
+
 **2D Assets & Concepts**
 * [User Interface (UI)](https://github.com/Gavelest/TrueBlue_GAME/wiki/User-Interface)
 * [Main Character (2D)](https://github.com/Gavelest/TrueBlue_GAME/wiki/Main-Character-(2D))
