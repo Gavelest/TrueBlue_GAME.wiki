@@ -18,3 +18,11 @@ The combat screen is reminiscent of older RPGs like Earthbound and Final Fantasy
 - If the player chooses [Items], they will be given an option to use items in their inventory (like healing, or other buff items).
 - If the player chooses [Defend], there will be two options; [Take Cover] there will be a % of damage reduction from incoming enemy attacks, or [Meat Shield] if successful will pull a hireling in front of the player for full damage reduction.
 - If the player chooses [Act], they have a few options; [Observe] will assess the enemy which will give them information on what they are and what they are weak to, [Speak] character will try to speak to the enemy, human or not. **WIP**
+
+The enemy will have a similar function to the player, with attacks and defences it will try to kill the player to its best ability. Some enemies will have chances to heal themselves or others.
+
+**The Player Wins**
+The player will continue their journey through the horrors to the next town, finding abandoned buildings and other POIs that will push them to explore more at the added risk of finding more terrifying creatures.
+
+**The Player Loses**
+The player will have a game over animation play on screen and will be prompted to go back to their last save.
