@@ -1,7 +1,16 @@
-Mood boards and links to them
+# Inspirations
+True Blue is inspired by old/older styled horror games and RPGs.
+Here is a list of games that we draw inspirations off:
 
-***
+Signalis
+Final Fantasy 7 og
+Resident Evil (earlier games)
+Earthbound
+Darkest Dungeon
+The Thing
+Undertale
 
+# Moodboards
 ### Player/Humans:
 ![TrueBlue](https://github.com/user-attachments/assets/b6c9995a-23a5-487e-8b6d-5f8c8345c500)
 Main Protagonist, No Link.
