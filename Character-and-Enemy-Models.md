@@ -30,3 +30,5 @@ Here are some guidelines on keeping our 3D models for our characters and enemies
 
 **Texturing**
 - As followed [here](https://github.com/Gavelest/TrueBlue_GAME/wiki/Textures)
+
+What we plan on adding can be found [here](https://github.com/Gavelest/TrueBlue_GAME/wiki/3D-Creatures-and-Enemies).
