@@ -2,12 +2,10 @@ Code Conventions
 
 Spacing: when writing new code its always spaced equally eg. 
 
-#  void Start()
-#       {
-
-#  	Code in here
-#  										
-#       }
+ void Start()
+      {
+  	Code in here
+      }
 
 When setting up public objects and stuff ensure the first word is lowercase and the second word is upper case eg. enemyUnit
 
