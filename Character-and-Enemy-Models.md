@@ -2,7 +2,7 @@
 
 **Art Direction**
 There were 2 key ideas we needed to follow when making the models for True Blue.
-1. The models need to be Australian
+1. The models need to be Australian Themed
 1. The models need to be low poly
 
 As True Blue is set in Australia it only made sense for the enemies and world to be Australian, though we opted to add a little horror twist.
