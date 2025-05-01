@@ -22,7 +22,7 @@ Something reminiscent of a typewriter?
 
 
 ## Main Menu (WIP)
-An idea for the main menu is to be decided, however we all know what a main menu needs. It's more so looking at what to put behind it.
+An idea for the main menu is to be decided, however we all know what a main menu needs. It's more so looking at what to put behind it. See moodboard [here](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inspirations-and-Moodboards#main-menus).
 
 **Contents -**
 Interactable interface either in the centre or on the left side.
