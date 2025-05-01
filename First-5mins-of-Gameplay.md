@@ -1,8 +1,20 @@
-### Gameplay
+This section is meant to be read in-order, however the lore can be skipped
+
+***
+
 The player opens up the game to a title screen ‘True Blue’, in the background it shows the cursed Australian outback that they will soon be in. The title screen has the options [New Game], [Settings], [Exit Game]. They click on [New Game], it fades into the game screen. The Character has just finished talking to their contractor, loaded up with items that they must deliver to the next town over.
 
-### Lore
-The Town has been desecrated, a lot of the people are sick, piles of dead bodies litter the outskirts. There is a lack of warmth that most small towns offer. Light is produced by torches and campfires, there is no running electricity anymore and oil is rare to come by. This is the result of a strange virus, almost curse like blanket over Australia. The animals became extremely hostile, mutated and gored, some even self destructive. The air thick with plague, most cannot withstand it and become severely ill. There has been a loss in transportation, even horses that used to be domesticated became violent and began eating meat.
 
-### Gameplay
-The player is prompted to travel to the right. They are lead out of the gates and begin to venture into the dark Australian forest. There will be atmospheric environments with scary sounds (Animals, wind howling, stick being broken, etc) being played “in the distance” to the player. It will be hard to discern if those noises are following the player or not. They will find an abandoned bag with a health item and a item of value, to show to the player that looking for “lost” items is rewarding.
+**LORE**: The Town has been desecrated, a lot of the people are sick, piles of dead bodies litter the outskirts. There is a lack of warmth that most small towns offer. Light is produced by torches and campfires, there is no running electricity anymore and oil is rare to come by. This is the result of a strange virus, almost curse like blanket over Australia. The animals became extremely hostile, mutated and gored, some even self destructive. The air thick with plague, most cannot withstand it and become severely ill. There has been a loss in transportation, even horses that used to be domesticated became violent and began eating meat.
+
+
+The player is prompted to travel to the right. They are lead out of the gates and begin to venture into the dark Australian forest. There will be atmospheric environments with scary sounds (Animals, wind howling, stick being broken, etc) being played “in the distance” to the player. It will be hard to discern if those noises are following the player or not. They will find an abandoned bag with a health item and an item of value, to show to the player that looking for “lost” items is rewarding. 
+
+Not too long afterwards the player can hear a whimpering dog, getting louder and louder as the player nears them. Soon enough the player can see an injured Dingo lying on the floor, the player is prompted to help them (wether that be by healing or putting them down is up to player interpretation). However, as the player gets closer the dingo suddenly snaps its head towards them. It starts to slowly get up, as if it was human - bones and flesh can be heard crunching and snapping. It’s once dog body is now mimicking a humans.
+
+The player is now engaged in combat for the first time.
+The combat screen is reminiscent of older RPGs like Earthbound and Final Fantasy 7 (OG), the player will have a few options to use; [Attack], [Items], [Defend], [Act] **WIP**.
+If the player chooses [Attack], they will be given a few actions to use on the enemy selected (which is the dingo in this case, however if there are multiple enemies there will be an option to choose another). Each item will have a unique attack, and especially between different classes of weapons like melee (short and long), ranged, etc.
+If the player chooses [Items], they will be given an option to use items in their inventory (like healing, or other buff items).
+If the player chooses [Defend], there will be two options; [Take Cover] there will be a % of damage reduction from incoming enemy attacks, or [Meat Shield] if successful will pull a hireling in front of the player for full damage reduction.
+If the player chooses [Act], they have a few options; [Observe] will assess the enemy which will give them information on what they are and what they are weak to, [Speak] character will try to speak to the enemy, human or not. **WIP**
