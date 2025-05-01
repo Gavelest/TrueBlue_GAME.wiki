@@ -21,10 +21,10 @@ Something reminiscent of a typewriter?
 
 
 
-## Main Menu
-TBD
+## Main Menu (WIP)
+An idea for the main menu is to be decided, however we all know what a main menu needs. It's more so looking at what to put behind it.
 
-Contents -
+**Contents -**
 Interactable interface either in the centre or on the left side.
 Background illustration, potential parts animated?
 * True Blue Title/Logo 
@@ -33,10 +33,13 @@ Background illustration, potential parts animated?
 * Options
 * Quit
 
-## Pause Menu
-Made to look like a piece of worn old paper that's be folded, refolded, used and reused over and over.
+Rough concepts
+![image](https://github.com/user-attachments/assets/c0f16a53-16b9-42c2-ac2e-691d52fb33f6)
 
-Contents -
+## Pause Menu
+Similarly to the main menu, we need a pop-up for the player to see when they pause and the required options to go with it, as every game pretty much has. Our pause menu is made to look like a piece of worn old paper that's been folded, refolded, used and reused over and over, as well as some scribbles surrounding our interactions to resume, pause, etc,. on top.
+
+**Contents -**
 * True Blue Title/Logo? (Not entirely necessary for a pause menu)
 * PAUSED
 * Resume
@@ -48,9 +51,9 @@ Contents -
 ![UI_Concepting_PauseMenu](https://github.com/user-attachments/assets/6b53dcc9-e5ad-490a-9b31-c2afbb09102c)
 
 ## Save/Load Menu
-Simple slot system, just chuck it on a simple background that covers the screen.
+Simple slot system, just chuck it on a simple background that covers the screen, much like the main menu or pause menu, but a lot more minimalistic and covering the whole screen.
 
-Contents -
+**Contents -**
 * Continue/Back
 * Main Menu (?)
 * Save
@@ -61,17 +64,17 @@ Contents -
 * Save Slot 3
 * ???
 
-## Game Over
-TBD
+## Game Over (WIP)
+We're unsure of what direction to go in for the game over screen as of writing this, however, we should likely keep it to the point with a simple transition to the screen that isn't too jarring.
 
-Contents -
+**Contents -**
 Simple to the point, perhaps a small illustration reminiscent of game over screens like Earthbound, but for the most part, might stick to being pretty much one background colour.
 * Game Over Text of some kind
 * Continue
 * Quit
 
-## Inventory
-TBD
+## Inventory (WIP)
+Looking into the [inventory management mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inventory-Management), it still isn't entirely decided what route we're going, other than that things are going to be limited for the player in a potentially similar way to Resident Evil.
 
 Depending on its implementation, the inventory system will need a lot of work in the UI department.
 
@@ -83,14 +86,14 @@ Leaning towards simple text hovering over the character's head, which can be use
 ### Potential character interaction/text pop-up UI
 ![image](https://github.com/user-attachments/assets/9cca89be-471d-4835-bb24-36dca11e8595)
 
-## Combat WIP
+## Combat (WIP)
 (I'll probably flesh this out more once I have a better idea of how it'll work on the tech side, though it should be reminiscent of standard turn-based RPGs)
 
 ### Rough Combat concepts
 ![image](https://github.com/user-attachments/assets/fe3230b0-5aa4-4a04-9b00-74c0485e29bf)
 
 
-## Insanity Indicator WIP
+## Insanity Indicator (WIP)
 Various Bars and indicators were drafted, but we're leaning towards making insanity purely a visual effect as an indicator rather than a standard health-bar-like indicator.
 
 ### Potentially scrapped Insanity indicators
