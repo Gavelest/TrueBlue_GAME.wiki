@@ -33,7 +33,8 @@ Background illustration, potential parts animated?
 * Options
 * Quit
 
-Rough concepts
+**Rough concepts -**
+
 ![image](https://github.com/user-attachments/assets/c0f16a53-16b9-42c2-ac2e-691d52fb33f6)
 
 ## Pause Menu
