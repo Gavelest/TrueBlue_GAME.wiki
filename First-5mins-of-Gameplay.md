@@ -14,7 +14,7 @@ Not too long afterwards the player can hear a whimpering dog, getting louder and
 
 The player is now engaged in combat for the first time.
 The combat screen is reminiscent of older RPGs like Earthbound and Final Fantasy 7 (OG), the player will have a few options to use; [Attack], [Items], [Defend], [Act] **WIP**.
-If the player chooses [Attack], they will be given a few actions to use on the enemy selected (which is the dingo in this case, however if there are multiple enemies there will be an option to choose another). Each item will have a unique attack, and especially between different classes of weapons like melee (short and long), ranged, etc.
-If the player chooses [Items], they will be given an option to use items in their inventory (like healing, or other buff items).
-If the player chooses [Defend], there will be two options; [Take Cover] there will be a % of damage reduction from incoming enemy attacks, or [Meat Shield] if successful will pull a hireling in front of the player for full damage reduction.
-If the player chooses [Act], they have a few options; [Observe] will assess the enemy which will give them information on what they are and what they are weak to, [Speak] character will try to speak to the enemy, human or not. **WIP**
+- If the player chooses [Attack], they will be given a few actions to use on the enemy selected (which is the dingo in this case, however if there are multiple enemies there will be an option to choose another). Each item will have a unique attack, and especially between different classes of weapons like melee (short and long), ranged, etc.
+- If the player chooses [Items], they will be given an option to use items in their inventory (like healing, or other buff items).
+- If the player chooses [Defend], there will be two options; [Take Cover] there will be a % of damage reduction from incoming enemy attacks, or [Meat Shield] if successful will pull a hireling in front of the player for full damage reduction.
+- If the player chooses [Act], they have a few options; [Observe] will assess the enemy which will give them information on what they are and what they are weak to, [Speak] character will try to speak to the enemy, human or not. **WIP**
