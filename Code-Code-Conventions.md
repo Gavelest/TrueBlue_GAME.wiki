@@ -1,9 +1,9 @@
-Code Conventions
+**Code Conventions**
 
 Spacing: when writing new code its always spaced equally 
 When setting up public objects and stuff ensure the first word is lowercase and the second word is upper case eg. enemyUnit
 
-Systems
+**Systems**
 
 Sanity system: the sanity system works by checking a slider's max value and then minusing this value until it would hit zero. Then there is a trigger that checks when you enter and exit a safe zone and will reset this back to the max value. This will then continue to tick down back to zero. 
 
