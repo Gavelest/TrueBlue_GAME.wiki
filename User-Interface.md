@@ -74,9 +74,17 @@ Simple to the point, perhaps a small illustration reminiscent of game over scree
 * Quit
 
 ## Inventory (WIP)
-Looking into the [inventory management mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inventory-Management), it still isn't entirely decided what route we're going, other than that things are going to be limited for the player in a potentially similar way to Resident Evil and Gloomwood.
+Looking into the [inventory management mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inventory-Management), it still isn't entirely decided what route we're going, other than that things are going to be limited for the player in a potentially similar way to Resident Evil and Tarkov with their tetris-like inventory system or something akin to Signalis. See moodboard [here](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inspirations-and-Moodboards#inventory).
 
 Depending on its implementation, the inventory system will need a lot of work in the UI department.
+
+Contents -
+Tetris like grid over something either with the same colour-scheme to the backpack but essentially be a box or something that matches the shape of the backpack more rectangular with maybe even side addons.
+
+Potential concepts -
+
+### Universal Storage (WIP)
+Potentially the same as the Inventory except the player is likely able to fit a lot more and while using the same mechanics (potentially) it'll probably have different visuals with the same mechanics and more space.
 
 ## Pop-up text
 For things that aren't combat-related, stuff like characters talking, sounds, etc. Essentially subtitles.
