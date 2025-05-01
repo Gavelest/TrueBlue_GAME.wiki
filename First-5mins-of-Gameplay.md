@@ -29,4 +29,6 @@ The player will continue their journey through the horrors to the next town, fin
 **The Player Loses**
 The player will have a game over animation play on screen and will be prompted to go back to their last save.
 
+***
+
 Players will want to play more of this game as it has interesting enemy designs, a thrilling atmosphere, a management system that makes the player think about what they have to bring and what they have to sacrifice, and a subtle linear game play loop from town a to town b.
