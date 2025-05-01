@@ -15,13 +15,13 @@
 **2D Assets & Concepts**
 * [User Interface (UI)](https://github.com/Gavelest/TrueBlue_GAME/wiki/User-Interface)
 * [Main Character (2D)](https://github.com/Gavelest/TrueBlue_GAME/wiki/Main-Character-(2D))
-* [Creatures & Enemies](https://github.com/Gavelest/TrueBlue_GAME/wiki/Enemies)
+* [2D Creatures & Enemies](https://github.com/Gavelest/TrueBlue_GAME/wiki/Enemies)
 * [Weapons](https://github.com/Gavelest/TrueBlue_GAME/wiki/Weapons)
 
 **3D Assets**
 * [Player Character (3D)](https://github.com/Gavelest/TrueBlue_GAME/wiki/Player-Character)
 * [Environments/Props](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environment-Props)
-* [Creatures & Enemies]
+* [3D Creatures & Enemies](https://github.com/Gavelest/TrueBlue_GAME/wiki/3D-Creatures-and-Enemies)
 
 **Tech/Coding?**
 * Coding standards?
