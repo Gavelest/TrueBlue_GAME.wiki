@@ -80,11 +80,13 @@ Looking into the [inventory management mechanics](https://github.com/Gavelest/Tr
 Depending on its implementation, the inventory system will need a lot of work in the UI department.
 
 Contents -
-Tetris like grid over something either with the same colour-scheme to the backpack but essentially be a box or something that matches the shape of the backpack more rectangular with maybe even side addons.
+Tetris-like grid over something, either with the same colour scheme as the backpack, but essentially be a box or something that matches the shape of the backpack more, make it more rectangular, potentially, with maybe even side add-ons.
 
 Potential concepts -
+![image](https://github.com/user-attachments/assets/47a54142-8886-4838-abcf-499f31d3f36e)
 
-## Universal Storage (WIP)
+### Universal Storage 
+(WIP - Linked to Inventory)
 Potentially the same as the Inventory except the player is likely able to fit a lot more and while using the same mechanics (potentially) it'll probably have different visuals with the same mechanics and more space.
 
 ## Pop-up text
