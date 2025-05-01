@@ -33,4 +33,4 @@
 * [UI Behaviour]
 
 **Tech/Coding?**
-* [Coding standards](https://github.com/Gavelest/TrueBlue_GAME/wiki/Systems-and-Code-Conventions)
+* [System and Code Conventions](https://github.com/Gavelest/TrueBlue_GAME/wiki/Systems-and-Code-Conventions)
