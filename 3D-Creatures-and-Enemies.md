@@ -33,7 +33,7 @@ Note that not all of these can be made within the next 6 months, however we will
 ***
 
 # Human Enemies
-If we have time for it, we will also add human enemies.
+If we have time for it, we will also add human enemies akin to the tri count of our main character at 2.5k tris.
 Here are some of our ideas:
 - Stalkers
 - Bandits
