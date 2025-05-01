@@ -3,7 +3,7 @@ We have a lot of options for weapons. But for now, we'd like to focus on at leas
 
 If we have time, our stretch goals are to add other weapons into the game, which can be seen in the respective [moodboard](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inspirations-and-Moodboards#weapons) for the weapons.
 
-Additional quick draw-ups:
+**Additional quick draw-ups:**
 ![image](https://github.com/user-attachments/assets/1d369b66-8807-45a0-a6ff-7e3d729cbb25)
 
 Currently, we have decided on the **Webly MK IV revolver** and a **broken glass bottle**. We aren't going to make them too different to their real-life counterparts so there isn't too much to concept out other than some minor tidbits.
