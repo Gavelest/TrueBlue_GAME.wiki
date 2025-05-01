@@ -31,4 +31,4 @@
 * [Special Mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Special-Mechanics)
 * [Turn Based Combat](https://github.com/Gavelest/TrueBlue_GAME/wiki/Turn-Based-Combat)
 * [Resource/Inventory Management]
-* [Environmental Exploration]
+* [Environmental Exploration](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environmental-Exploration)
