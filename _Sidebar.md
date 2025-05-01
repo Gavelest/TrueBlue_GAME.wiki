@@ -26,7 +26,7 @@
 * Etc.
 
 **Gameplay**
-* [First 5 Minutes (IMPORTANT)]
+* [First 5 Minutes](https://github.com/Gavelest/TrueBlue_GAME/wiki/First-5mins-of-Gameplay)
 * [Special Mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Special-Mechanics)
 * [Turn Based Combat](https://github.com/Gavelest/TrueBlue_GAME/wiki/Turn-Based-Combat)
 * [Resource/Inventory Management](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inventory-Management)
