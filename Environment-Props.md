@@ -13,6 +13,41 @@ To keep the models consistent we needed to follow a few rules.
 
 ***
 
-What we have/What we need
+**What we have/What we need**
 
 One of the focal points of the props was making them modular, this means making the props usable in a variety of POIs with little to no changes. This was easily done by making general objects that fit into many different POIs, props such as trees, rocks and small structures were key and variations of these props were made to make it less obvious that we were reusing the same objects. We only made around 2-3 different versions of each prop however, ideally each prop would have anywhere from 4-6 different versions, but due to time restrictions we only did a few. 
+
+
+**The Props that have been made**
+
+
+
+
+Structures (Houses, vehicles, water tanks, etc)
+
+![Structures](https://github.com/user-attachments/assets/c9d67c0e-925b-43d7-8adf-9ca80aea093e)
+
+***
+
+
+
+
+
+Terrain (Trees, rocks and foliage)
+
+![Terrain](https://github.com/user-attachments/assets/220c471f-c113-49f7-ab87-541e55e18b86)
+
+***
+
+
+
+
+
+Decorations (Campfires, road signs, anything that adds extra details to a POI)
+
+![Decorations](https://github.com/user-attachments/assets/1b14bc6d-d9ad-463a-a020-45acfb54a61a)
+
+***
+
+
+
