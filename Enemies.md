@@ -10,3 +10,5 @@ They can be boiled down to some simple descriptions:
 - Kookaburras with disturbing mouths and distorted laughs
 - Kangaroos with exaggerated features like claws
 - etc.
+
+What we plan on adding can be found [here](https://github.com/Gavelest/TrueBlue_GAME/wiki/3D-Creatures-and-Enemies).
