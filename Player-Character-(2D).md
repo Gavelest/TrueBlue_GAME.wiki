@@ -28,4 +28,5 @@ While not the most interesting colours
 ![MainChar_Colours_1](https://github.com/user-attachments/assets/0f21a825-19ce-40c9-bc26-15501010df83)
 ![MainChar_Colours2](https://github.com/user-attachments/assets/1db268e2-e70c-4354-9c19-051f32a5e195)
 ### Final Colours
-![image](https://github.com/user-attachments/assets/3123f629-1b17-4ef8-8184-89648224008a)
+![image](https://github.com/user-attachments/assets/aa69d553-553b-407f-83c2-244e8d4048ca)
+
