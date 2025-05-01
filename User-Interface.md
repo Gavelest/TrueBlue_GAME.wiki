@@ -65,6 +65,19 @@ Simple slot system, just chuck it on a simple background that covers the screen,
 * Save Slot 3
 * ???
 
+## Options Menu
+Holds the essential things you can change in-game. Will likely match one of the previous menu styles, such as the save/load menu.
+
+Contents -
+Some of these are probably not entirely necessary.
+* Back
+* Master Volume (Slider? Percentage? Both?)
+* Music
+* Sfx
+* Resolution
+* Fullscreen/Windowed
+* Key binds
+
 ## Game Over (WIP)
 We're unsure of what direction to go in for the game over screen as of writing this, however, we should likely keep it to the point with a simple transition to the screen that isn't too jarring.
 
@@ -80,7 +93,7 @@ Looking into the [inventory management mechanics](https://github.com/Gavelest/Tr
 Depending on its implementation, the inventory system will need a lot of work in the UI department.
 
 Contents -
-Tetris-like grid over something, either with the same colour scheme as the backpack, but essentially be a box or something that matches the shape of the backpack more, make it more rectangular, potentially, with maybe even side add-ons.
+* Tetris-like grid over something, either with the same colour scheme as the backpack, but essentially be a box or something that matches the shape of the backpack more, make it more rectangular, potentially, with maybe even side add-ons.
 
 Potential concepts -
 ![image](https://github.com/user-attachments/assets/47a54142-8886-4838-abcf-499f31d3f36e)
