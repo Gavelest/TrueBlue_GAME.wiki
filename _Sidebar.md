@@ -24,11 +24,12 @@
 * [3D Creatures & Enemies](https://github.com/Gavelest/TrueBlue_GAME/wiki/3D-Creatures-and-Enemies)
 
 **Gameplay**
+* [Basic Mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Basic-Mechanics)
 * [Special Mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Special-Mechanics)
 * [Turn Based Combat](https://github.com/Gavelest/TrueBlue_GAME/wiki/Turn-Based-Combat)
 * [Resource/Inventory Management](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inventory-Management)
 * [Environmental Exploration](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environmental-Exploration)
-* [Character Movement]()
+
 
 **Tech/Coding**
 * [System and Code Conventions](https://github.com/Gavelest/TrueBlue_GAME/wiki/Systems-and-Code-Conventions)
