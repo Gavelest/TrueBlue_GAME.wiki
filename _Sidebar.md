@@ -18,7 +18,6 @@
 * [Weapons](https://github.com/Gavelest/TrueBlue_GAME/wiki/Weapons)
 
 **3D Assets**
-* [3D Assets Rules]
 * [Player Character (3D)](https://github.com/Gavelest/TrueBlue_GAME/wiki/Player-Character)
 * [Environments/Props](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environment-Props)
 * [Creatures & Enemies]
