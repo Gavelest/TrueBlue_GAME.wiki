@@ -24,7 +24,7 @@ To boil it down:
 
 
 ## Colours
-While not the most interesting colours
+While not the most interesting colours, towards the end I wanted to keep it accurate enough to what the uniform colours actually are, albeit these are still quite a bit darker. The pops of blue were also pulled in because the name of the game.
 ![MainChar_Colours_1](https://github.com/user-attachments/assets/0f21a825-19ce-40c9-bc26-15501010df83)
 ![MainChar_Colours2](https://github.com/user-attachments/assets/1db268e2-e70c-4354-9c19-051f32a5e195)
 ### Final Colours
