@@ -17,3 +17,8 @@ Interactive Items
 - Written notes
 - Dead bodies
 - Special Items that will help contribute to the lore
+
+## Enemy Spawns
+For the chance of more loot the player risks encountering more enemies. They will only have a limited amount of healing items and will have to choose if its worth the risk or not.
+- Enemy spawn rates will be fair but will punish the player if they don’t have enough health or healing items
+- What spawns will make sense for the POI that the player is in
