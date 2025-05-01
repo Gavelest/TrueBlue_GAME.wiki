@@ -9,3 +9,10 @@ To keep the models consistent we needed to follow a few rules.
 1. Make sure the models fit the artsyle  
 
 ![Props](https://github.com/user-attachments/assets/07b2ede4-0409-41e4-98c9-7ff8a83917ad)
+
+
+***
+
+What we have/What we need
+
+One of the focal points of the props was making them modular, this means making the props usable in a variety of POIs with little to no changes. This was easily done by making general objects that fit into many different POIs, props such as trees, rocks and small structures were key and variations of these props were made to make it less obvious that we were reusing the same objects. We only made around 2-3 different versions of each prop however, ideally each prop would have anywhere from 4-6 different versions, but due to time restrictions we only did a few. 
