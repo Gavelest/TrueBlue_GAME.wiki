@@ -1,0 +1,8 @@
+### Gameplay
+The player opens up the game to a title screen ‘True Blue’, in the background it shows the cursed Australian outback that they will soon be in. The title screen has the options [New Game], [Settings], [Exit Game]. They click on [New Game], it fades into the game screen. The Character has just finished talking to their contractor, loaded up with items that they must deliver to the next town over.
+
+### Lore
+The Town has been desecrated, a lot of the people are sick, piles of dead bodies litter the outskirts. There is a lack of warmth that most small towns offer. Light is produced by torches and campfires, there is no running electricity anymore and oil is rare to come by. This is the result of a strange virus, almost curse like blanket over Australia. The animals became extremely hostile, mutated and gored, some even self destructive. The air thick with plague, most cannot withstand it and become severely ill. There has been a loss in transportation, even horses that used to be domesticated became violent and began eating meat.
+
+### Gameplay
+The player is prompted to travel to the right. They are lead out of the gates and begin to venture into the dark Australian forest. There will be atmospheric environments with scary sounds (Animals, wind howling, stick being broken, etc) being played “in the distance” to the player. It will be hard to discern if those noises are following the player or not. They will find an abandoned bag with a health item and a item of value, to show to the player that looking for “lost” items is rewarding.
