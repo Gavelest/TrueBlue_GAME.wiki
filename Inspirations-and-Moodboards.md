@@ -13,6 +13,7 @@ Here is a list of games that we draw inspirations off:
 # Moodboards
 ### Player/Humans:
 ![TrueBlue](https://github.com/user-attachments/assets/b6c9995a-23a5-487e-8b6d-5f8c8345c500)
+![MainChar_Moodboard_2](https://github.com/user-attachments/assets/604c91d3-4731-41df-aeb4-d54bd5f219ca)
 Main Protagonist, No Link.
 
 ### Weapons
