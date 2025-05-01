@@ -23,12 +23,15 @@
 * [Environments/Props](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environment-Props)
 * [3D Creatures & Enemies](https://github.com/Gavelest/TrueBlue_GAME/wiki/3D-Creatures-and-Enemies)
 
-**Tech/Coding?**
-* Coding standards?
-* Etc.
-
 **Gameplay**
 * [Special Mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Special-Mechanics)
 * [Turn Based Combat](https://github.com/Gavelest/TrueBlue_GAME/wiki/Turn-Based-Combat)
 * [Resource/Inventory Management](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inventory-Management)
 * [Environmental Exploration](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environmental-Exploration)
+* [Character Movement]
+* [NPC Behaviour]
+* [UI Behaviour]
+
+**Tech/Coding?**
+* [Coding standards]
+* Etc.
