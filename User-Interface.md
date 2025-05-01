@@ -83,7 +83,7 @@ Tetris like grid over something either with the same colour-scheme to the backpa
 
 Potential concepts -
 
-### Universal Storage (WIP)
+## Universal Storage (WIP)
 Potentially the same as the Inventory except the player is likely able to fit a lot more and while using the same mechanics (potentially) it'll probably have different visuals with the same mechanics and more space.
 
 ## Pop-up text
