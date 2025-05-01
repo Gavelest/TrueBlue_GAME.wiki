@@ -1,0 +1,3 @@
+# The Player Character
+
+When creating the player character it was important to retain the most important details while still remaining under the 2500 tri count we set for enemy/player models. This wasn't to difficult as a lot of the detail can be shown through the textures. The backpack was kept apart from the model, this was for animation purposes and restricted the model less. The rest of the clothing items were combined with the model as we don't plan on having other outfits as of now.
