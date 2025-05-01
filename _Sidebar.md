@@ -9,7 +9,7 @@
 * [Textures](https://github.com/Gavelest/TrueBlue_GAME/wiki/Textures)
 
 **File Naming**
-* [Rules](https://github.com/Gavelest/TrueBlue_GAME/wiki/File-Naming-Rules)
+* [File Naming Rules](https://github.com/Gavelest/TrueBlue_GAME/wiki/File-Naming-Rules)
 
 **2D Assets & Concepts**
 * [User Interface (UI)](https://github.com/Gavelest/TrueBlue_GAME/wiki/User-Interface)
@@ -18,7 +18,7 @@
 * [Weapons](https://github.com/Gavelest/TrueBlue_GAME/wiki/Weapons)
 
 **3D Assets**
-* [Rules]
+* [3D Assets Rules]
 * [Player Character (3D)](https://github.com/Gavelest/TrueBlue_GAME/wiki/Player-Character)
 * [Environments/Props](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environment-Props)
 * [Creatures & Enemies]
