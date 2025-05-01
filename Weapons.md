@@ -10,10 +10,10 @@ Currently, we have decided on the **Webly MK IV revolver** and a **broken glass 
 
 The Webley revolver was chosen for both its unique design and mechanism (the break action reloading system) and its use throughout both ww1 and ww2 by Australia, and the glass bottle was chosen because its a simple improvised weapon that fits the game aesthetic and because its a reference to glassing people, Aussie slang for hitting someone with a glass bottle. Essentially, the weapons were mainly decided on their linkage to Australia and them being well known as Australian things.
 
-### Weapon Concepting
-**Webly**
+## Weapon Concepting
+### Webly
 ![image](https://github.com/user-attachments/assets/6ad7b04b-e819-40a8-8d29-c4e25b567e7a)
 
-**Glass Bottle**
+### Glass Bottle
 Perhaps base it slightly off of VB long necks? Due to their infamy.
 ![image](https://github.com/user-attachments/assets/528e0798-5dca-46bd-99e7-1c4e9ed7f038)
