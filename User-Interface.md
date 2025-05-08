@@ -87,6 +87,9 @@ Simple to the point, perhaps a small illustration reminiscent of game over scree
 * Continue
 * Quit
 
+![image](https://github.com/user-attachments/assets/5b1ed372-4a96-428e-ac61-60385e6487d4)
+
+
 ## Inventory (WIP)
 Looking into the [inventory management mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inventory-Management), it still isn't entirely decided what route we're going, other than that things are going to be limited for the player in a potentially similar way to Resident Evil and Tarkov with their tetris-like inventory system or something akin to Signalis. See moodboard [here](https://github.com/Gavelest/TrueBlue_GAME/wiki/Inspirations-and-Moodboards#inventory).
 
