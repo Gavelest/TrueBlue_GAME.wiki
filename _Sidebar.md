@@ -22,7 +22,7 @@
 * [Player Character (3D)](https://github.com/Gavelest/TrueBlue_GAME/wiki/Player-Character)
 * [Environments/Props](https://github.com/Gavelest/TrueBlue_GAME/wiki/Environment-Props)
 * [3D Creatures & Enemies](https://github.com/Gavelest/TrueBlue_GAME/wiki/3D-Creatures-and-Enemies)
-* [3D weapons]()
+* [3D weapons](https://github.com/Gavelest/TrueBlue_GAME/wiki/3D-weapons)
 
 **Gameplay**
 * [Basic Mechanics](https://github.com/Gavelest/TrueBlue_GAME/wiki/Basic-Mechanics)
