@@ -10,7 +10,6 @@ Things can be opted out to be handwritten by us.
 Something reminiscent of a typewriter?
 
 ### Potential typefaces
-(All of these are free for commercial use.)
 ![image](https://github.com/user-attachments/assets/8dfce1f6-2dcb-481c-b07a-ab62dc11f72d)
 ![image](https://github.com/user-attachments/assets/9aff732e-5ddb-4ede-a5dd-5b98d3c76dd1)
 ![image](https://github.com/user-attachments/assets/63779bb9-381f-4a6e-90d9-61e6734dffc2)
@@ -18,7 +17,7 @@ Something reminiscent of a typewriter?
 ![image](https://github.com/user-attachments/assets/3f841e02-5247-4d15-bdb5-72270c52cc2c)
 ![image](https://github.com/user-attachments/assets/861b4fe9-0731-43b9-8fd7-cfdc29fb6a7d)
 ![image](https://github.com/user-attachments/assets/736c4301-3a77-4865-aa4e-2621f2e53cb1)
-
+(All of these fonts are free for commercial use.)
 
 
 ## Main Menu (WIP)
@@ -68,7 +67,7 @@ Simple slot system, just chuck it on a simple background that covers the screen,
 ## Options Menu
 Holds the essential things you can change in-game. Will likely match one of the previous menu styles, such as the save/load menu.
 
-Contents -
+**Contents - **
 Some of these are probably not entirely necessary.
 * Back
 * Master Volume (Slider? Percentage? Both?)
@@ -95,15 +94,14 @@ Looking into the [inventory management mechanics](https://github.com/Gavelest/Tr
 
 Depending on its implementation, the inventory system will need a lot of work in the UI department.
 
-Contents -
+**Contents -**
 * Tetris-like grid over something, either with the same colour scheme as the backpack, but essentially be a box or something that matches the shape of the backpack more, make it more rectangular, potentially, with maybe even side add-ons.
 
-Potential concepts -
+**Potential concepts -**
 ![image](https://github.com/user-attachments/assets/47a54142-8886-4838-abcf-499f31d3f36e)
 
-Early testing build -
+**Early testing build -**
 ![image](https://github.com/user-attachments/assets/94353c37-9e68-4ae7-9186-0f7dfc644ac0)
-https://github.com/user-attachments/assets/c580774b-0f69-4aff-abc4-24bd2f71620f
 
 ### Universal Storage 
 (WIP - Linked to Inventory)
