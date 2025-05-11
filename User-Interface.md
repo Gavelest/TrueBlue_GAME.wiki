@@ -101,6 +101,10 @@ Contents -
 Potential concepts -
 ![image](https://github.com/user-attachments/assets/47a54142-8886-4838-abcf-499f31d3f36e)
 
+Early testing build -
+https://github.com/user-attachments/assets/c580774b-0f69-4aff-abc4-24bd2f71620f
+
+
 ### Universal Storage 
 (WIP - Linked to Inventory)
 Potentially the same as the Inventory except the player is likely able to fit a lot more and while using the same mechanics (potentially) it'll probably have different visuals with the same mechanics and more space.
