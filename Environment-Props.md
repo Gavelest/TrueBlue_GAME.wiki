@@ -25,9 +25,12 @@ One of the focal points of the props was making them modular, this means making 
 
 Structures (Houses, vehicles, water tanks, etc)
 
-![Structures](https://github.com/user-attachments/assets/c9d67c0e-925b-43d7-8adf-9ca80aea093e)
+![Structures_2](https://github.com/user-attachments/assets/185a50ae-9706-4327-a58b-c772e7032872)
+
 
 ***
+
+
 
 
 
