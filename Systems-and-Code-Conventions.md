@@ -9,7 +9,7 @@ When setting up public objects and stuff ensure the first word is lowercase and 
 
 **Player controller:** this is a very simple controller that checks and makes sure the player is on the ground. It then checks the inputs of the keyboard and moves the player in that way. There is then another script that checks the camera and ensures it follows the player and also limits it to how far it can rotate around the player. 
 
-**Enemy patrol:** the patrol uses a code that creates an array and then moves the enemy between these array points in whatever way you would like it to go. This will then continue forever.
+**Enemy patrol:** Currently we are using Navmesh for enemy path finding. If the player is in its view bubble it will start to chase the player (Even if the player is behind the enemy, will work on making the view a cone rather than a circle.). There is a secondary bubble that is considered an attack bubble, however we will disregard this since when the player and enemy boxes collide it will force the player into turn-based combat.
 
 **Pickup System:** the game checks where the player is and if you are to then reach an object eg. spider, the game checks the trigger and then allows the player to pick it up and then the game will get rid of the object on the floor. This then enters the player hand until it is used or dropped.
 
