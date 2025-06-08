@@ -1,1 +1,27 @@
-TBD
+What went well:
+* Development of concept art and 3D models,
+* Super supportive team,
+* Character camera,
+* Atmosphere,
+
+What didn’t go well
+* Level design,
+* Indecisive and took too long to make final decisions,
+* The combat was super difficult to make and implement for Gav,
+* Trello board,
+* Scaling of 3D models,
+
+Good/Bad 
+* Character controls,
+* Combat,
+
+What we would change
+* Focus less on polishing so early on,
+* Structure for creating assets (a priority list),
+* Play testing more of the game mechanics and level design earlier on,
+* Change the combat from Turn Based to Real Time
+
+
+***
+
+We worked well as a team and the art direction was strong, but indecisiveness and sticking to a difficult to implement combat system gave us a lot of trouble. Next semester we will work towards fixing these issues and implement better levels and new combat system that compliments our game aesthetic more. While the team is happy with some areas of the project there is room for improvement, but overall the team did great.  
