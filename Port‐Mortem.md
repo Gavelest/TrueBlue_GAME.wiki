@@ -3,6 +3,7 @@ What went well:
 * Super supportive team,
 * Character camera,
 * Atmosphere,
+* The team overall did a really good job and tried their best on whatever they were working on,
 
 What didn’t go well
 * Level design,
@@ -10,8 +11,8 @@ What didn’t go well
 * The combat was super difficult to make and implement for Gav,
 * Trello board,
 * Scaling of 3D models,
-* While it ended up okay in the end, our test build executable didn't work as intended on test day
-* The Trello was mostly forgotten about and underutilized by everyone
+* While it ended up okay in the end, our test build executable didn't work as intended on test day,
+* The Trello was mostly forgotten about and underutilised by everyone,
 
 Good/Bad 
 * Character controls,
