@@ -10,6 +10,8 @@ What didn’t go well
 * The combat was super difficult to make and implement for Gav,
 * Trello board,
 * Scaling of 3D models,
+* While it ended up okay in the end, our test build executable didn't work as intended on test day
+* The Trello was mostly forgotten about and underutilized by everyone
 
 Good/Bad 
 * Character controls,
@@ -19,7 +21,8 @@ What we would change
 * Focus less on polishing so early on,
 * Structure for creating assets (a priority list),
 * Play testing more of the game mechanics and level design earlier on,
-* Change the combat from Turn Based to Real Time
+* Change the combat from Turn-Based to Real Time
+* Send out more updates on what we're up to
 
 
 ***
