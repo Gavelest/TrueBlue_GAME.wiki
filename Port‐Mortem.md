@@ -4,6 +4,7 @@ What went well:
 * Character camera,
 * Atmosphere,
 * The team overall did a really good job and tried their best on whatever they were working on,
+* Testing questionnaire helped get back really helpful information for the future, 
 
 What didn’t go well
 * Level design,
@@ -13,6 +14,7 @@ What didn’t go well
 * Scaling of 3D models,
 * While it ended up okay in the end, our test build executable didn't work as intended on test day,
 * The Trello was mostly forgotten about and underutilised by everyone,
+* More time should be put into bug fixing,
 
 Good/Bad 
 * Character controls,
@@ -24,6 +26,7 @@ What we would change
 * Play testing more of the game mechanics and level design earlier on,
 * Change the combat from Turn-Based to Real Time
 * Send out more updates on what we're up to
+* Give more time to basic mechanics and ensuring things are working well,
 
 
 ***
