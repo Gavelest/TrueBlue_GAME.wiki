@@ -6,7 +6,7 @@
 ## Design Pillars
 ### What our game is:
 * Survival Horror
-* Soft Story Telling (Environmental)
+* Atmospheric
 * Low Poly
 
 ### What our game is **NOT**:
